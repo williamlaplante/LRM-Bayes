@@ -1,12 +1,20 @@
 # Conjugate Generalized Bayesian Inference for Discrete Doubly Intractable Problems
 
-<!--This repository contains code accompanying the paper:
+Code to reproduce the experiments in the paper.
 
-*Conjugate Generalized Bayesian Inference for Discrete Doubly Intractable Problems*.        
-Laplante, W., Altamirano, M., Knoblauch, J., Duncan, A., & Briol, F.-X. (2025). [arXiv link](https://arxiv.org/abs/2511.23275). -->  
+## Folders
+- `LRM/`: the method (LRM-Bayes)
+- `experiments/`: notebooks and scripts that run the experiments
+- `data/`: datasets, described in `data/README.md`
+- `DiscreteFisherBayes/`: code for the comparison method
 
+## Installation
 ```bash
-├── LRM/          # Core implementation of the method
-├── experiments/  # Scripts to reproduce paper experiments
-└── data/         # Not included (too large) but available upon request
+conda create -n lrm python=3.13.2
+conda activate lrm
+pip install -r requirements.txt
 ```
+
+## Credit
+`DiscreteFisherBayes/` is a copy of https://github.com/takuomatsubara/Discrete-Fisher-Bayes,
+included with permission. We made minor changes to its imports so it runs from this repository.
